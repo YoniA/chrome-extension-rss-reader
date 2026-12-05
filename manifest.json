@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Quiet RSS",
+  "version": "1.0.0",
+  "description": "A quiet, local RSS and Atom inbox. No accounts, tracking, or dependencies.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "storage",
+    "alarms",
+    "offscreen",
+    "unlimitedStorage"
+  ],
+  "host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Open Quiet RSS"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
